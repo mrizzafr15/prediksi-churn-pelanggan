@@ -1,0 +1,79 @@
+{
+  "best_model_name": "Random Forest",
+  "decision_threshold": 0.5,
+  "test_metrics_at_threshold": {
+    "precision": 0.5392,
+    "recall": 0.7727,
+    "f1": 0.6352,
+    "accuracy": 0.7644,
+    "pr_auc": 0.6519,
+    "roc_auc": 0.8416,
+    "confusion_matrix": [
+      [
+        788,
+        247
+      ],
+      [
+        85,
+        289
+      ]
+    ]
+  },
+  "train_reference_stats": {
+    "tenure_mean": 32.49,
+    "tenure_std": 24.57,
+    "monthly_mean": 64.93,
+    "monthly_std": 30.14,
+    "churn_prevalence_train": 0.2654
+  },
+  "top_features": [
+    {
+      "feature": "ord__Contract",
+      "importance": 0.1463
+    },
+    {
+      "feature": "num__tenure",
+      "importance": 0.1282
+    },
+    {
+      "feature": "num__TotalCharges",
+      "importance": 0.0966
+    },
+    {
+      "feature": "num__rasio_biaya",
+      "importance": 0.0657
+    },
+    {
+      "feature": "cat__TechSupport_No",
+      "importance": 0.0643
+    },
+    {
+      "feature": "cat__OnlineSecurity_No",
+      "importance": 0.0612
+    },
+    {
+      "feature": "num__MonthlyCharges",
+      "importance": 0.0564
+    },
+    {
+      "feature": "cat__InternetService_Fiber optic",
+      "importance": 0.049
+    },
+    {
+      "feature": "cat__PaymentMethod_Electronic check",
+      "importance": 0.0425
+    },
+    {
+      "feature": "cat__InternetService_DSL",
+      "importance": 0.0221
+    },
+    {
+      "feature": "cat__OnlineBackup_No",
+      "importance": 0.0193
+    },
+    {
+      "feature": "cat__OnlineSecurity_Yes",
+      "importance": 0.0186
+    }
+  ]
+}
